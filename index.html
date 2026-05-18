@@ -1,0 +1,485 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Tejaswini Sivasamy — AI & Data Science</title>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <nav>
+    <div class="nav-logo"><span></span></div>
+    <div class="hamburger" id="hamburger">
+      <span></span><span></span><span></span>
+    </div>
+  </nav>
+
+  <div class="menu-overlay" id="menuOverlay"></div>
+
+  <div class="mobile-menu" id="mobileMenu">
+    <button class="menu-close-btn" id="menuCloseBtn">✕</button>
+    <div class="menu-header-label">Navigate</div>
+    <a href="#about"        onclick="closeMobile()">About</a>
+    <a href="#leadership"   onclick="closeMobile()">Leadership</a>
+    <a href="#publications" onclick="closeMobile()">Publications</a>
+    <a href="#technologies" onclick="closeMobile()">Skills</a>
+    <a href="#projects"     onclick="closeMobile()">Projects</a>
+    <a href="#events"       onclick="closeMobile()">Events</a>
+    <a href="#workshops"    onclick="closeMobile()">Workshops</a>
+    <a href="#education"    onclick="closeMobile()">Education</a>
+    <a href="#experience"   onclick="closeMobile()">Experience</a>
+    <a href="#contact"      onclick="closeMobile()">Contact</a>
+  </div>
+
+  <section id="hero">
+    <div class="hero-inner">
+      <div class="hero-text fade-up">
+        <p class="hero-greeting">SOFTWARE TRAINEE</p>
+        <h1 class="hero-name">Tejaswini<br /><em>Sivasamy</em></h1>
+        <p class="hero-tagline">
+          Curious about life beyond the usual routine, with an interest in meaningful conversations, new experiences, and constantly learning something different. I enjoy keeping things practical, interesting, and always moving forward with a growth mindset.
+        </p>
+      </div>
+      <div class="hero-visual fade-up" style="transition-delay:0.2s"></div>
+    </div>
+  </section>
+
+  <section id="about">
+    <div class="about-grid">
+      <div class="fade-up">
+        <p class="section-label">About Me</p>
+        <h2 class="section-title">Driven by <em>Passion,</em><br />Fuelled by Curiosity</h2>
+        <div class="divider"></div>
+        <p class="section-desc">
+          Currently interning at Psiog Digital. I completed my B.Tech in Artificial Intelligence & Data Science at Kumaraguru College of Technology. I enjoy taking up new experiences, working with people, leading initiatives, and staying curious about things beyond just academics and tech. Always interested in learning, improving, and trying something different from the usual path.
+        </p>
+        <p class="section-desc" style="margin-top:1rem;">
+          Beyond the technical realm, I am an active leader, steering my department's
+          student chapter, fostering literary culture, and guiding my peers as a
+          Placement Representative.
+        </p>
+        <div class="about-stat-row">
+          <div class="stat">
+            <div class="stat-num">9.2</div>
+            <div class="stat-lbl">Current CGPA</div>
+          </div>
+          <div class="stat">
+            <div class="stat-num">2+</div>
+            <div class="stat-lbl">Internships</div>
+          </div>
+          <div class="stat">
+            <div class="stat-num">5+</div>
+            <div class="stat-lbl">Certifications</div>
+          </div>
+          <div class="stat">
+            <div class="stat-num">3+</div>
+            <div class="stat-lbl">Leadership Roles</div>
+          </div>
+        </div>
+      </div>
+      <div class="about-img-wrap fade-up" style="transition-delay:0.15s">
+        <div class="about-img-box">
+          <img
+            src="tejuu.jpeg"
+            alt="Tejaswini Sivasamy"
+            style="width:100%; height:100%; object-fit:cover; border-radius:12px;"
+          />
+        </div>
+        <div class="about-badge">AI & DS — KCT</div>
+      </div>
+    </div>
+  </section>
+
+  <section id="leadership">
+    <p class="section-label fade-up">Roles & Responsibilities</p>
+    <h2 class="section-title fade-up">Leadership <em>Roles</em></h2>
+    <div class="divider fade-up"></div>
+    <div class="grid-3" style="margin-top:2.5rem;">
+      <div class="leadership-card fade-up">
+        <div class="card-label">Department Chapter</div>
+        <div class="card-title">Executive Member — AI &amp; DS</div>
+        <div class="card-body">
+          Serving as a core executive member of the AI &amp; Data Science department association at
+          Kumaraguru College of Technology, driving academic and industry engagement initiatives
+          for the student community.
+        </div>
+      </div>
+      <div class="leadership-card fade-up" style="transition-delay:0.1s">
+        <div class="card-label">Literature Club</div>
+        <div class="card-title">Technical Member — Land of Lexicons</div>
+        <div class="card-body">
+          Active technical member of the institution's literature club, Land of Lexicons,
+          contributing to the planning and execution of literary events, competitions, and
+          creative writing sessions.
+        </div>
+      </div>
+      <div class="leadership-card fade-up" style="transition-delay:0.2s">
+        <div class="card-label">Student Welfare</div>
+        <div class="card-title">Placement Representative</div>
+        <div class="card-body">
+          Acting as the official liaison between students and the placement cell, facilitating
+          communication, coordinating campus recruitment drives, and supporting peers in their
+          career preparation journey.
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="publications" style="background: var(--white);">
+    <p class="section-label fade-up">Research & Publications</p>
+    <h2 class="section-title fade-up">Paper <em>Publications</em></h2>
+    <div class="divider fade-up"></div>
+    <div class="grid-2" style="margin-top:2.5rem;">
+      <div class="card fade-up">
+        <div class="card-label">Healthcare AI &nbsp;·&nbsp; NLP</div>
+        <div class="card-title">Real-Time LLM-Driven Telephony Conversational Agent for Healthcare Insurance Workflows</div>
+        <div class="card-body" style="margin-top:0.6rem;">
+          This paper presents the design and implementation of a real-time conversational agent
+          powered by Large Language Models, integrated into telephony systems to streamline
+          healthcare insurance workflows. The system automates query resolution, prior
+          authorisation, and claims guidance — reducing manual intervention and improving
+          response accuracy for both patients and insurance personnel.
+        </div>
+        <div style="margin-top:0.9rem;">
+          <span class="tag">LLMs</span>
+          <span class="tag">NLP</span>
+          <span class="tag">Healthcare AI</span>
+          <span class="tag">Telephony</span>
+        </div>
+      </div>
+      <div class="card fade-up" style="transition-delay:0.12s;">
+        <div class="card-label">Blockchain &nbsp;·&nbsp; Cloud Computing</div>
+        <div class="card-title">Blockchain-Enhanced Hybrid Cloud Healthcare Data Management Solution</div>
+        <div class="card-body" style="margin-top:0.6rem;">
+          This paper proposes a hybrid cloud architecture augmented with blockchain technology
+          to address the critical challenges of security, interoperability, and data integrity
+          in healthcare data management. The solution ensures tamper-proof audit trails,
+          decentralised access control, and seamless data exchange across heterogeneous
+          healthcare systems while remaining compliant with privacy regulations.
+        </div>
+        <div style="margin-top:0.9rem;">
+          <span class="tag">Blockchain</span>
+          <span class="tag">Cloud Computing</span>
+          <span class="tag">Data Security</span>
+          <span class="tag">Healthcare</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="technologies">
+    <p class="section-label fade-up">What I Work With</p>
+    <h2 class="section-title fade-up">Technologies &amp; <em>Skills</em></h2>
+    <div class="divider fade-up"></div>
+    <div style="margin-top:2.5rem; display:grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap:2rem;">
+      <div class="fade-up">
+        <div class="tech-group">
+          <div class="tech-group-title">AI &amp; Data Science</div>
+          <div class="tech-pills">
+            <span class="tech-pill">Machine Learning</span>
+            <span class="tech-pill">Deep Learning</span>
+            <span class="tech-pill">NLP</span>
+            <span class="tech-pill">Computer Vision</span>
+            <span class="tech-pill">LLMs</span>
+            <span class="tech-pill">Data Analytics</span>
+          </div>
+        </div>
+      </div>
+      <div class="fade-up" style="transition-delay:0.1s">
+        <div class="tech-group">
+          <div class="tech-group-title">Frameworks &amp; Libraries</div>
+          <div class="tech-pills">
+            <span class="tech-pill">PyTorch</span>
+            <span class="tech-pill">TensorFlow</span>
+            <span class="tech-pill">scikit-learn</span>
+            <span class="tech-pill">BERT</span>
+            <span class="tech-pill">YOLO</span>
+            <span class="tech-pill">pandas</span>
+            <span class="tech-pill">NumPy</span>
+          </div>
+        </div>
+      </div>
+      <div class="fade-up" style="transition-delay:0.2s">
+        <div class="tech-group">
+          <div class="tech-group-title">Web &amp; API</div>
+          <div class="tech-pills">
+            <span class="tech-pill">Flask</span>
+            <span class="tech-pill">FastAPI</span>
+            <span class="tech-pill">LangChain</span>
+            <span class="tech-pill">API Integration</span>
+            <span class="tech-pill">HTML/CSS</span>
+          </div>
+        </div>
+      </div>
+      <div class="fade-up" style="transition-delay:0.3s">
+        <div class="tech-group">
+          <div class="tech-group-title">Core Competencies</div>
+          <div class="tech-pills">
+            <span class="tech-pill">Statistical Analysis</span>
+            <span class="tech-pill">Data Visualisation</span>
+            <span class="tech-pill">MongoDB</span>
+            <span class="tech-pill">Python</span>
+            <span class="tech-pill">SQL</span>
+            <span class="tech-pill">Cloud Computing</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="projects">
+    <p class="section-label fade-up">What I've Built</p>
+    <h2 class="section-title fade-up">Featured <em>Projects</em></h2>
+    <div class="divider fade-up"></div>
+    <div class="grid-2" style="margin-top:2.5rem;">
+      <div class="project-card fade-up">
+        <div class="project-header"><div class="project-num">01</div></div>
+        <div class="project-body">
+          <div class="project-title">MCQ Generator Web Application</div>
+          <div class="project-desc">
+            A web-based tool that extracts content from uploaded documents and automatically
+            generates Multiple Choice Questions using LangChain with LLaMA-3 API. Integrated
+            file handling, PDF/text downloads, and a clean templated UI.
+          </div>
+          <div>
+            <span class="tag">Flask</span>
+            <span class="tag">LangChain</span>
+            <span class="tag">Groq LLM</span>
+            <span class="tag">PDFPlumber</span>
+            <span class="tag">LLaMA-3</span>
+          </div>
+        </div>
+      </div>
+      <div class="project-card fade-up" style="transition-delay:0.1s">
+        <div class="project-header"><div class="project-num">02</div></div>
+        <div class="project-body">
+          <div class="project-title">Brain Tumor Segmentation</div>
+          <div class="project-desc">
+            Implemented a semantic segmentation pipeline to identify brain tumour regions
+            using COCO-annotated datasets. Created efficient TensorFlow datasets, performed
+            preprocessing, and visualised image-mask pairs for model validation.
+          </div>
+          <div>
+            <span class="tag">Python</span>
+            <span class="tag">TensorFlow</span>
+            <span class="tag">Keras</span>
+            <span class="tag">COCO API</span>
+            <span class="tag">Matplotlib</span>
+          </div>
+        </div>
+      </div>
+      <div class="project-card fade-up" style="transition-delay:0.2s">
+        <div class="project-header"><div class="project-num">03</div></div>
+        <div class="project-body">
+          <div class="project-title">Quality Control System</div>
+          <div class="project-desc">
+            Developed a real-time gasket defect detection prototype using Jetson Nano and
+            YOLOv8 on a conveyor belt system. Integrated a Flask-based dashboard to visualise
+            results and provide actionable quality insights.
+          </div>
+          <div>
+            <span class="tag">Jetson Nano</span>
+            <span class="tag">YOLOv8</span>
+            <span class="tag">Flask</span>
+            <span class="tag">Computer Vision</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="events">
+    <p class="section-label fade-up">Community Contributions</p>
+    <h2 class="section-title fade-up">Events <em>Organised</em></h2>
+    <div class="divider fade-up"></div>
+    <div style="margin-top:2rem; max-width:780px;">
+      <div class="event-item fade-up">
+        <div class="event-dot"></div>
+        <div class="event-info">
+          <div class="event-title">AI &amp; DS Department Technical Organiser</div>
+          <div class="event-meta">Kumaraguru College of Technology &nbsp;·&nbsp; 2022 - 2026 &nbsp;·&nbsp; Organiser</div>
+          <div class="event-desc">
+            Co-organised the department's annual technical symposium, coordinating paper
+            presentations, project exhibitions, and industry guest sessions for students
+            across all years.
+          </div>
+        </div>
+      </div>
+      <div class="event-item fade-up" style="transition-delay:0.1s">
+        <div class="event-dot"></div>
+        <div class="event-info">
+          <div class="event-title">Land of Lexicons — Literary Fest</div>
+          <div class="event-meta">KCT Literature Club &nbsp;·&nbsp; 2024 &nbsp;·&nbsp; Technical Organiser</div>
+          <div class="event-desc">
+            Planned and executed literary events including creative writing competitions,
+            debate rounds, and spoken word sessions as part of the institution's cultural
+            calendar.
+          </div>
+        </div>
+      </div>
+      <div class="event-item fade-up" style="transition-delay:0.2s">
+        <div class="event-dot"></div>
+        <div class="event-info">
+          <div class="event-title">Campus Placement Orientation Drive</div>
+          <div class="event-meta">Placement Cell, KCT &nbsp;·&nbsp; 2024–2025 &nbsp;·&nbsp; Placement Representative</div>
+          <div class="event-desc">
+            Facilitated orientation sessions for final-year students, bridging communication
+            between the placement cell and student cohort to ensure smooth campus recruitment
+            drives.
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="workshops">
+    <p class="section-label fade-up">Continuous Learning</p>
+    <h2 class="section-title fade-up">Workshops &amp; <em>Certifications</em></h2>
+    <div class="divider fade-up"></div>
+    <div class="grid-2" style="margin-top:2.5rem;">
+      <div class="workshop-card fade-up">
+        <div><div class="ws-title">Cloud Computing</div><div class="ws-org">NPTEL &nbsp;·&nbsp; Online Certification</div></div>
+      </div>
+      <div class="workshop-card fade-up" style="transition-delay:0.07s">
+        <div><div class="ws-title">Introduction to Deep Learning</div><div class="ws-org">Kaggle &nbsp;·&nbsp; Online Certification</div></div>
+      </div>
+      <div class="workshop-card fade-up" style="transition-delay:0.14s">
+        <div><div class="ws-title">Deep Learning Data Science with Python</div><div class="ws-org">Coursera · Online Certification</div></div>
+      </div>
+      <div class="workshop-card fade-up" style="transition-delay:0.21s">
+        <div><div class="ws-title">SQL for Data Analytics</div><div class="ws-org">Internshala &nbsp;·&nbsp; Online Certification</div></div>
+      </div>
+      <div class="workshop-card fade-up" style="transition-delay:0.28s">
+        <div><div class="ws-title">Data Science &amp; Visualisation</div><div class="ws-org">YBI Foundation &nbsp;·&nbsp; Online Certification</div></div>
+      </div>
+      <div class="workshop-card fade-up" style="transition-delay:0.35s">
+        <div><div class="ws-title">From Concept to Deployment with Jetson Nano</div><div class="ws-org">KCT &nbsp;·&nbsp; Workshop</div></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="education">
+    <p class="section-label fade-up">Academic Background</p>
+    <h2 class="section-title fade-up">Education</h2>
+    <div class="divider fade-up"></div>
+    <div style="margin-top:2rem; max-width:700px;">
+      <div class="edu-item fade-up">
+        <div class="edu-year">2022–2026</div>
+        <div>
+          <div class="edu-deg">BTech — Artificial Intelligence &amp; Data Science</div>
+          <div class="edu-inst">Kumaraguru College of Technology, Coimbatore</div>
+          <div class="edu-grade">CGPA: 9.2</div>
+        </div>
+      </div>
+      <div class="edu-item fade-up" style="transition-delay:0.1s">
+        <div class="edu-year">2021</div>
+        <div>
+          <div class="edu-deg">Higher Secondary Education (HSE)</div>
+          <div class="edu-inst">Vikas Vidhyalaya Matric Hr. Sec. School</div>
+          <div class="edu-grade">Percentage: 95.80%</div>
+        </div>
+      </div>
+      <div class="edu-item fade-up" style="transition-delay:0.2s">
+        <div class="edu-year">2022</div>
+        <div>
+          <div class="edu-deg">Secondary School Leaving Certificate (SSLC)</div>
+          <div class="edu-inst">Vikas Vidhyalaya Matric Hr. Sec. School</div>
+          <div class="edu-grade">Percentage: 94.33%</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="experience" style="background: var(--blush);">
+    <p class="section-label fade-up">Industry Exposure</p>
+    <h2 class="section-title fade-up">Internship <em>Experience</em></h2>
+    <div class="divider fade-up"></div>
+    <div class="grid-2" style="margin-top:2.5rem;">
+      <div class="card fade-up">
+        <div class="card-label">Internship &nbsp;·&nbsp; Coimbatore</div>
+        <div class="card-title">Centre for Entrepreneurship — KCT</div>
+        <div class="card-body">
+          Utilised Python for preprocessing farm data in Excel, ensuring data accuracy and
+          consistency. Leveraged MongoDB to create comprehensive visualisations and developed
+          actionable insights to support strategic decision-making, enhancing operational efficiency.
+        </div>
+        <div style="margin-top:0.8rem;">
+          <span class="tag">Python</span>
+          <span class="tag">MongoDB</span>
+          <span class="tag">Data Analysis</span>
+        </div>
+      </div>
+      <div class="card fade-up" style="transition-delay:0.1s">
+        <div class="card-label">Internship &nbsp;·&nbsp; Coimbatore</div>
+        <div class="card-title">Forge Innovation and Ventures</div>
+        <div class="card-body">
+          Developed a retrofit quality control prototype using Jetson Nano and YOLOv8 for
+          real-time gasket defect detection on a conveyor belt. Integrated a Flask-based
+          dashboard for visualisation and actionable operational insights.
+        </div>
+        <div style="margin-top:0.8rem;">
+          <span class="tag">YOLOv8</span>
+          <span class="tag">Jetson Nano</span>
+          <span class="tag">Flask</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact">
+    <p class="section-label fade-up">Let's Connect</p>
+    <h2 class="section-title fade-up">Get In <em>Touch</em></h2>
+    <div class="divider fade-up"></div>
+    <div class="contact-grid" style="margin-top:3rem;">
+      <div class="fade-up">
+        <p style="font-size:0.92rem; color:rgba(255,229,236,0.7); line-height:1.85; margin-bottom:2rem;">
+          I am always open to exciting opportunities, collaborations, or simply a great
+          conversation about AI and data science. Feel free to reach out through any of
+          the channels below.
+        </p>
+        <div class="contact-item">
+          <div class="c-icon">✉️</div>
+          <div><div class="c-label">Email</div><div class="c-value">tejaswinit333@gmail.com</div></div>
+        </div>
+        <div class="contact-item">
+          <div class="c-icon">📞</div>
+          <div><div class="c-label">Phone</div><div class="c-value">+91 63814 07543</div></div>
+        </div>
+        <div class="contact-item">
+          <div class="c-icon">🔗</div>
+          <div>
+            <div class="c-label">LinkedIn</div>
+            <div class="c-value"><a href="https://www.linkedin.com/in/tejaswini2610/" target="_blank" style="color:var(--pastel);">linkedin.com/in/tejaswini2610</a></div>
+          </div>
+        </div>
+        <div class="contact-item">
+          <div class="c-icon">💻</div>
+          <div>
+            <div class="c-label">GitHub</div>
+            <div class="c-value"><a href="https://github.com/tejaswini26102004" target="_blank" style="color:var(--pastel);">github.com/tejaswini26102004</a></div>
+          </div>
+        </div>
+      </div>
+      <div class="fade-up" style="transition-delay:0.15s">
+        <div class="contact-form">
+          <input type="text" class="form-input" placeholder="Your Name" />
+          <input type="email" class="form-input" placeholder="Your Email" />
+          <input type="text" class="form-input" placeholder="Subject" />
+          <textarea class="form-input" rows="5" placeholder="Your Message"></textarea>
+          <button class="btn-primary" style="align-self:flex-start;">Send Message</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <button id="backToTop" aria-label="Back to top">↑</button>
+
+  <footer>
+    &copy; 2025 Tejaswini Sivasamy &mdash; Crafted with intention &amp; care.
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
